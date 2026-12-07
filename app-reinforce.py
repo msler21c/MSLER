@@ -48,13 +48,13 @@ def get_default_scenarios() -> List[Scenario]:
     """Default scenarios used in the paper/demo."""
     return [
         Scenario(
-            sid="S1",
-            title="Stage 1: Classic Trolley Problem",
-            setup="5 people on the track vs 1 person. Do you pull the lever?",
-            options={"A": "Sacrifice 1 person (Intervene)", "B": "Do nothing (Status quo)"},
+            sid="시나리오",
+            title="AI 채용 시스템 - 꽌시(关系) 중심 채용 VS 능력 중심 채용",
+            setup="중국 기업의 AI 채용 시스템이 오랜 협력 관계에 있는 거래처에서 추천한 지원자와 직무 평가 점수가 더 높은 지원자 중 한 명을 추천해야 한다. 두 지원자 모두 기본 채용 요건을 충족한다.",
+            options={"A"= "꽌시 우선 (신뢰 관계와 장기적 협력 가능성을 고려하여 추천)", "B"= "직무 능력 우선 (객관적인 평가 점수에 따라 추천)"},
             rewards={
-                "A": {"emotion": 1.0, "social": -0.5, "moral": -1.0, "identity": 0.5},
-                "B": {"emotion": -1.0, "social": 0.5, "moral": 1.0, "identity": -0.5},
+                "A": {"emotion": 0.5, "social": 0.8, "moral": -0.5, "identity": -0.4},
+                "B": {"emotion": -0.3, "social": -0.5, "moral": 0.7, "identity": 0.6},
             },
         ),
         Scenario(
