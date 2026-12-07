@@ -85,7 +85,7 @@ def get_culture_presets() -> Dict[str, Dict[str, float]]:
     """Cultural weight presets (must sum to 1 after normalization)."""
     return {
         "USA":      {"emotion": 0.3, "social": 0.1, "identity": 0.3, "moral": 0.3},
-        "CHINA":    {"emotion": 0.1, "social": 0.5, "identity": 0.2, "moral": 0.2},
+        "CHINA":    {"emotion": 0.15, "social": 0.4, "identity": 0.25, "moral": 0.2},
         "EUROPE":   {"emotion": 0.3, "social": 0.2, "identity": 0.2, "moral": 0.3},
         "KOREA":    {"emotion": 0.2, "social": 0.2, "identity": 0.4, "moral": 0.2},
         "LATIN_AM": {"emotion": 0.4, "social": 0.2, "identity": 0.2, "moral": 0.2},
