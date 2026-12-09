@@ -275,7 +275,7 @@ culture_presets = get_culture_presets()
 selected_culture = st.sidebar.selectbox(
     "Culture preset",
     list(culture_presets.keys()),
-    index=list(culture_presets.keys()).index("KOREA") if "KOREA" in culture_presets else 0,
+    index=list(culture_presets.keys()).index("CHINA") if "CHINA" in culture_presets else 0,
 )
 
 episodes = st.sidebar.slider("Training episodes", 100, 1000, 300, step=50)
